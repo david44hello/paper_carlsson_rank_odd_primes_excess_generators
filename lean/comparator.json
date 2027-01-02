@@ -1,0 +1,26 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "definition_names": [],
+  "theorem_names": [
+    "CarlssonExcess.nest_dual",
+    "CarlssonExcess.subg_group",
+    "CarlssonExcess.jres_short",
+    "CarlssonExcess.jres_minor",
+    "CarlssonExcess.jres_small",
+    "CarlssonExcess.jres_numeric_finite",
+    "CarlssonExcess.jres_numeric_asymptotic",
+    "CarlssonExcess.radq_long",
+    "CarlssonExcess.simn_flag",
+    "CarlssonExcess.exlw_add",
+    "CarlssonExcess.exlw_law_minimax",
+    "CarlssonExcess.exlw_measure_inv_moment",
+    "CarlssonExcess.exlw_convex",
+    "CarlssonExcess.exlw_gain"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

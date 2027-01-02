@@ -1,0 +1,59 @@
+paper_label	tex_label	kind	status	lean_module	lean_decl	notes
+Theorem 3.1	detp:tight	theorem	not_formalized	-	-	Contraction-kernel quotient tightening in Section 3 (not formalized).
+Theorem 3.2	detp:layers	theorem	not_formalized	-	-	Layer deficit and contraction-kernel bound for p >= 7 (not formalized).
+Theorem 3.3	detp:atfive	theorem	not_formalized	-	-	Liftable-module criterion at p = 5 (not formalized).
+Corollary 3.4	detp:summand	corollary	not_formalized	-	-	Summand and gap Betti bound in Section 3 (not formalized).
+Corollary 3.5	detp:stmt_5	corollary	not_formalized	-	-	Highest-degree (h-1)m Betti bound in Section 3 (not formalized).
+Theorem 3.6	detp:source	theorem	not_formalized	-	-	Ext vanishing criterion for detected products (not formalized).
+Corollary 3.7	detp:local	corollary	not_formalized	-	-	Coordinate-subgroup local detection criterion (not formalized).
+Theorem 4.1	nest:nested	theorem	not_formalized	-	-	Nested evaluation contraction-kernel bound (not formalized).
+Theorem 4.2	nest:block	theorem	not_formalized	-	-	Block contraction-kernel bound in Section 4 (not formalized).
+Corollary 4.3	nest:rank	corollary	not_formalized	-	-	Action-free quadratic rank Betti bound (not formalized).
+Lemma 4.4	nest:norm	lemma	not_formalized	-	-	Nested subgroup codimension norm inequality (not formalized).
+Lemma 4.5	nest:weighted	lemma	not_formalized	-	-	Weighted quotient splitting lemma (not formalized).
+Lemma 4.6	nest:dual	lemma	proved	CarlssonExcess.NestedDual	CarlssonExcess.nest_dual	Full proof over any algebraically closed field for finite families of invariant submodules.
+Lemma 4.7	nest:kernel	lemma	not_formalized	-	-	Four-factor annihilating subspace codimension bound (not formalized).
+Theorem 5.1	subg:main	theorem	not_formalized	-	-	Superexponential action/rank Betti bound (not formalized).
+Corollary 5.2	subg:stmt_2	corollary	not_formalized	-	-	Superexponential rank corollary for dim N <= 7 (not formalized).
+Lemma 5.3	subg:cap	lemma	not_formalized	-	-	Prime-field equivariant quotient splitting lemma (not formalized).
+Lemma 5.4	subg:group	lemma	proved	CarlssonExcess.SubgroupStabilizer	CarlssonExcess.subg_group	Full proof of subgroup stabilizer bound J_G^2 X = 0 in Y[u+2] with codim G <= dim Z.
+Lemma 5.5	subg:combined	lemma	not_formalized	-	-	Combined subgroup annihilator bound (not formalized).
+Theorem 6.1	jres:short	theorem	proved	CarlssonExcess.ModularRestriction	CarlssonExcess.jres_short	Full proof of the Modular Subgroup Restriction Theorem: codim H <= rho * dim B and J_H^f B = 0.
+Lemma 6.2	jres:minor	lemma	proved	CarlssonExcess.GenericRankMinor	CarlssonExcess.jres_minor	Full proof of the finite-field generic-rank minor bound over K of cardinality p^d.
+Lemma 6.3	jres:small	lemma	proved	CarlssonExcess.MultiplicityCut	CarlssonExcess.jres_small	Full proof of the multiplicity-space subgroup cut codim H <= 2*d*delta_l with J_H^5 C_l = 0.
+Theorem 6.4	jres:application	theorem	not_formalized	-	-	Cohomological Betti deduction from Theorem 6.1 (not formalized).
+Corollary 6.5	jres:numeric	corollary	partial_core	CarlssonExcess.ModularRestriction	CarlssonExcess.jres_numeric_finite, CarlssonExcess.jres_numeric_asymptotic	Proves the finite-prime (p >= 32000) and asymptotic (p >= 10^12) parameter inequalities of Corollary 6.5; the cohomological deduction via Theorem 6.4 is not formalized.
+Theorem 7.1	exgn:main	theorem	not_formalized	-	-	Uniform-in-rank excess-generator lower bound (not formalized).
+Corollary 7.2	exgn:algebra	corollary	not_formalized	-	-	Subalgebra Betti bound for excess generators (not formalized).
+Lemma 7.3	exgn:tail	lemma	not_formalized	-	-	Tail nilpotence lemma in Section 7 (not formalized).
+Lemma 7.4	exgn:middle	lemma	not_formalized	-	-	Middle radical layer dimension bound (not formalized).
+Theorem 8.1	late:main	theorem	not_formalized	-	-	Asymptotic 3/2 excess-generator threshold (not formalized).
+Lemma 8.2	late:charge	lemma	not_formalized	-	-	Late radical layer charging inequality (not formalized).
+Corollary 8.3	late:alg	corollary	not_formalized	-	-	Asymptotic 3/2 subalgebra Betti bound (not formalized).
+Theorem 9.1	radq:cubic	theorem	not_formalized	-	-	Multi-quotient cubic bound with constant 27/2 (not formalized).
+Corollary 9.2	radq:large	corollary	not_formalized	-	-	Indecomposable summand concentration corollary (not formalized).
+Corollary 9.3	radq:gen	corollary	not_formalized	-	-	(27/2)^(1/3) excess-generator Betti bound (not formalized).
+Lemma 9.4	radq:long	lemma	proved	CarlssonExcess.LongBlocks	CarlssonExcess.radq_long	Full proof of the long Jordan block subspace bound b * codim H <= a with H^(2b) = 0.
+Lemma 9.5	radq:height	lemma	not_formalized	-	-	Divided-operator kernel height lemma (not formalized).
+Corollary 9.6	radq:dual	corollary	not_formalized	-	-	Dual cyclic submodule dimension bound (not formalized).
+Lemma 10.1	simn:flag	lemma	proved	CarlssonExcess.LongBlocks	CarlssonExcess.simn_flag	Full proof of the simultaneous nilpotence flag H_b with codim H_b <= sum f_b(l_j) and H_b^(2b) = 0.
+Theorem 10.2	simn:main	theorem	not_formalized	-	-	Single radical-layer cubic bound with constant 54 (not formalized).
+Corollary 10.3	simn:cubes	corollary	not_formalized	-	-	Separating-family cubic bound with constant 54 (not formalized).
+Corollary 10.4	simn:gen	corollary	not_formalized	-	-	54^(1/3) excess-generator and single-layer Betti bound (not formalized).
+Theorem 11.1	cycw:main	theorem	not_formalized	-	-	Cyclic one-dimensional-socle cubic bound with constant 54 (not formalized).
+Lemma 11.2	cycw:transfer	lemma	not_formalized	-	-	Priced-basis transfer inequality (not formalized).
+Corollary 11.3	cycw:quot	corollary	not_formalized	-	-	Quotient-family cubic bound with exponent (1-tau)^3 (not formalized).
+Corollary 11.4	cycw:one	corollary	not_formalized	-	-	Simultaneous layer bounds for cyclic subquotient (not formalized).
+Lemma 11.5	cycw:var	lemma	not_formalized	-	-	Generic product rank annihilating subspace lemma (not formalized).
+Theorem 11.6	cycw:rank	theorem	not_formalized	-	-	Generic operator-product rank lower bound (not formalized).
+Corollary 11.7	cycw:stmt_7	corollary	not_formalized	-	-	Generic power rank bound on ker(x) and A_v/xA_v (not formalized).
+Lemma 12.1	exlw:add	lemma	proved	CarlssonExcess.PricedBases	CarlssonExcess.exlw_add	Full proof of priced-basis additivity for arbitrary nonempty finite families.
+Theorem 12.2	exlw:law	theorem	partial_core	CarlssonExcess.PricedBases	CarlssonExcess.exlw_law_minimax	Proves the minimax probability-law existence theorem given the single-basis upper bound (the cohomological verification of the single-basis bound via Lemma 11.2 is not formalized).
+Theorem 12.3	exlw:measure	theorem	partial_core	CarlssonExcess.FloorIntegral	CarlssonExcess.exlw_measure_inv_moment	Proves integrability of t^(-1) and the inverse-moment bound (12.6) from the uniform integral bound (12.5) with beta in [-1, 1); the weak-limit construction of mu and pi from discrete laws is not formalized.
+Theorem 12.4	exlw:area	theorem	not_formalized	-	-	Subsequence rank-area and rank lower bounds (not formalized).
+Theorem 12.5	exlw:convex	theorem	partial_core	CarlssonExcess.ConvexOrderEndpoint	CarlssonExcess.exlw_convex	Proves all endpoint conclusions from the limiting integral inequality (hineq): inverse moment = 2, tilted measure mean = 1/2, convex-order domination by nu, mean bounds (12.10), and Dirac concentration at 1/2 when w_1 = 1; the weak-limit construction of mu and pi yielding hineq is not formalized.
+Corollary 12.6	exlw:gain	corollary	partial_core	CarlssonExcess.ConvexOrderEndpoint	CarlssonExcess.exlw_gain	Proves the analytic gain lower bound gain(beta) <= C from the tilted-tail chord bound, gain(beta) <= 2, strict excess > 1 whenever some w_k > 0, and exact value 2 when w_1 = 1; the rank-limit transfer to the chord bound via Theorem 12.4 is not formalized.
+Theorem 13.1	pair:main	theorem	not_formalized	-	-	Improved 61.02 cubic bound via multiplication pairing (not formalized).
+Lemma 13.2	pair:local	lemma	not_formalized	-	-	Localized per-subspace probability laws (not formalized).
+Corollary 13.3	pair:stmt_3	corollary	not_formalized	-	-	Improved 61.02(1-tau)^3 quotient-family cubic bound (not formalized).
+Corollary 13.4	pair:stmt_4	corollary	not_formalized	-	-	Improved (61.02)^(1/3) excess-generator Betti bound (not formalized).
